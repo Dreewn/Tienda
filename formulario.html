@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <style>
+        body {
+            background-color: antiquewhite;
+        }
+        label {
+            font-family: Arial, sans-serif;
+            font-size: 18px;
+        }
+        h1 {
+            font-size: 25px;
+            color: brown;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+    </style>
+
+</head>
+<body>
+    <h1>Formulario de pedidos a domicilio</h1>
+    <p>Volver al <a href="index.html">Inicio</a></p>
+    <form action="formulario.php" method="post">
+        <fieldset>
+            <legend>Datos Personales</legend>
+            
+            <p>
+                <label for="nombre">Nombre y apellidos: </label>
+                <input type="text" name="nombre" id="nombre" maxlength="50">
+            </p>
+            <p>
+                <label for="contra">Contraseña: </label>
+                <input type="password" name="contra" id="contra" maxlength="8">
+            </p>
+            <p>
+                <label for="usuario">Usuario: </label>
+                <input type="text" name="usuario" id="usuario" value="anónimo" disabled>
+            </p>
+        </fieldset>
+        <fieldset>
+            <legend>Datos del pedido</legend>
+
+            <p>
+                Pedido:
+                <p>
+                    <label for="durum">Durum</label>
+                    <input type="radio" name="pedido" id="durum">
+                </p>
+                <p>
+                    <label for="doner">Döner</label>
+                    <input type="radio" name="pedido" id="doner" checked>
+                </p>
+                <p>
+                    <label for="pizza">Pizza</label>
+                    <input type="radio" name="pedido" id="pizza">
+                </p>
+                <p>
+                    <label for="plato">Plato de kebab</label>
+                    <input type="radio" name="pedido" id="plato">
+                </p>
+                <p>
+                    <label for="falafel">Falafel</label>
+                    <input type="radio" name="pedido" id="falafel">
+                </p>
+                <p>
+                    <label for="combinado">Plato combinado</label>
+                    <input type="radio" name="pedido" id="combinado">
+                </p>
+                
+            </p>
+            <p>
+                <label for="restaurante">Restaurante: </label>
+                <select name="restaurante" id="restaurante">
+                    <option value="Alcazar">Alcázar de San Juan</option>
+                    <option value="Tomelloso">Tomelloso</option>
+                    <option value="Lleida">Lleida</option>
+                    <option value="Barcelona">Barcelona</option>
+                </select>
+
+            </p>
+            <p>
+                <label for="obs">Observaciones: </label>
+                <textarea name="obs" id="obs" cols="20" rows="5" placeholder="mixto, pizza 4 quesos, etc"></textarea>
+            </p>
+        </fieldset>
+        <p>
+            <label for="ofertas">Deseo recibir novedades sobre ofertas y promociones: </label>
+            <input type="checkbox" name="ofertas" id="ofertas" checked>
+        </p>
+        <p>
+            <label for="datos">Declaro haber leido y aceptar las condiciones y la normativa sobre protección de datos</label>
+            <input type="checkbox" name="datos" id="datos">
+        </p>
+        <p>
+            <label for="foto">Adjuntar foto DNI: </label>
+            <input type="file" name="foto" id="foto">
+        </p>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Reiniciar Formulario">
+        
+    </form>
+</body>
+</html>
